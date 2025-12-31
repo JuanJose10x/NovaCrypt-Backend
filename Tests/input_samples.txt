@@ -1,0 +1,53 @@
+=============================
+  NovaCrypt – Test Cases
+  Backend Encryption Module
+=============================
+
+NOTE:
+These are simple manual test cases for the backend.
+They show expected behavior for Caesar and Morse ciphers.
+
+
+-----------------------------
+1) Caesar Cipher Tests
+-----------------------------
+
+[Case 1]
+Input: HELLO
+Shift: 3
+Expected encrypted: KHOOR
+Expected decrypted: HELLO
+
+[Case 2]
+Input: ATTACK AT DAWN
+Shift: 5
+Expected encrypted: FYYFHP FY IFBS
+Expected decrypted: ATTACK AT DAWN
+
+[Case 3]
+Input: NOVACRYPT
+Shift: 2
+Expected encrypted: PQXCETARB 
+Expected decrypted: NOVACRYPT
+
+
+-----------------------------
+2) Morse Code Tests
+-----------------------------
+
+(Assuming standard international Morse)
+
+[Case 4]
+Input: HELLO
+Expected encrypted (Morse): .... . .-.. .-.. ---
+Expected decrypted: HELLO
+
+[Case 5]
+Input: SOS
+Expected encrypted (Morse): ... --- ...
+Expected decrypted: SOS
+
+[Case 6]
+Input: NOVA
+Expected encrypted (Morse): -. --- ...- .-
+Expected decrypted: NOVA
